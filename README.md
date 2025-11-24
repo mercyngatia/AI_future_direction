@@ -1,108 +1,106 @@
-AI Future Directions Assignment
-Project Overview
+# AI Future Directions Assignment
 
-This repository contains my complete submission for the AI Future Directions assignment. It explores emerging AI technologies and includes practical prototypes showing how AI might shape the future.
+## Project Overview
 
-What's Inside This Project
-Part 1: Thinking About AI's Future
-Question 1: Edge AI vs Cloud AI
+This repository contains my complete submission for the **AI Future
+Directions** assignment. It explores emerging AI technologies and
+includes practical prototypes showing how AI might shape the future.
 
-Explained how Edge AI works locally on devices instead of relying on cloud processing.
+## What's Inside This Project
 
-Real example: Self-flying drones that make instant decisions without internet.
+## Part 1: Thinking About AI's Future
 
-Question 2: Quantum AI vs Classical AI
+### **Question 1: Edge AI vs Cloud AI**
 
-Compared classical computers (step-by-step calculations) with quantum computers (many states at once).
+-   Explained how Edge AI works locally on devices instead of relying on
+    cloud processing.
+-   Real example: Self-flying drones that make instant decisions without
+    internet.
 
-Highlighted industries like medicine and logistics that would benefit most.
+### **Question 2: Quantum AI vs Classical AI**
 
-Question 3: Human-AI Teamwork in Healthcare
+-   Compared classical computers (step-by-step calculations) with
+    quantum computers (many states at once).
+-   Highlighted industries like medicine and logistics that would
+    benefit most.
 
-Described how AI reduces repetitive tasks so doctors can focus on patient care.
+### **Question 3: Human-AI Teamwork in Healthcare**
 
-Showed how radiologists and nurses collaborate with AI instead of being replaced.
+-   Described how AI reduces repetitive tasks so doctors can focus on
+    patient care.
+-   Showed how radiologists and nurses collaborate **with** AI instead
+    of being replaced.
 
-Smart Cities Case Study
+## Smart Cities Case Study
 
-Analyzed how AI and sensors help improve traffic flow and reduce pollution.
+-   Analyzed how AI and sensors help improve traffic flow and reduce
+    pollution.
+-   Discussed challenges like keeping smart-city data secure.
 
-Discussed challenges like keeping smart-city data secure.
+## Part 2: Building AI Projects
 
-Part 2: Building AI Projects
-Project 1: Smart Recycling AI
+### **Project 1: Smart Recycling AI**
 
-Built an AI model that identifies recyclable materials.
+-   Built an AI model that identifies recyclable materials.
+-   Optimized for phones and small devices using TensorFlow Lite.
+-   Demonstrated instant offline classification (ideal for smart trash
+    bins).
 
-Optimized for phones and small devices using TensorFlow Lite.
+### **Project 2: Smart Farm Design**
 
-Demonstrated instant offline classification (ideal for smart trash bins).
+-   Designed an AI-powered smart farming system.
+-   Listed required sensors (soil moisture, temperature, humidity,
+    etc.).
+-   Created a crop yield prediction model.
+-   Added a diagram showing system architecture.
 
-Project 2: Smart Farm Design
+### **Project 3: Fair AI Medicine**
 
-Designed an AI-powered smart farming system.
+-   Analyzed the Cancer Genomic Atlas dataset for bias.
+-   Found underrepresentation in some ethnic groups.
+-   Proposed methods for fair, inclusive medical AI systems.
 
-Listed required sensors (soil moisture, temperature, humidity, etc.).
+## Part 3: Future AI Invention -- My 2030 Proposal
 
-Created a crop yield prediction model.
+### **AI Climate Engineers**
 
-Added a diagram showing system architecture.
+-   **Problem:** Climate change complexity makes human-only solutions
+    slow.
+-   **Solution:** AI systems that analyze global climate data and
+    optimize green interventions.
+-   **AI Workflow:** Processes satellite imagery, weather patterns, and
+    energy usage.
+-   **Benefits:** Faster climate action and improved renewable energy
+    planning.
+-   **Risks:** Avoiding unintended environmental impacts and high energy
+    use.
 
-Project 3: Fair AI Medicine
+## Bonus: Quantum Computing
 
-Analyzed the Cancer Genomic Atlas dataset for bias.
+-   Used IBM Quantum Experience to build a simple quantum circuit.
+-   Explained how quantum systems can accelerate drug discovery.
+-   Covered basic quantum concepts relevant to future AI.
 
-Found underrepresentation in some ethnic groups.
+## Key Technologies Used
 
-Proposed methods for fair, inclusive medical AI systems.
+-   TensorFlow & TensorFlow Lite
+-   Python
+-   Google Colab
+-   IBM Quantum Experience
+-   Kaggle datasets
+-   TCGA dataset
 
-Part 3: Future AI Invention – My 2030 Proposal
-AI Climate Engineers
+## What I Learned
 
-Problem: Climate change complexity makes human-only solutions slow.
+-   Running AI on small devices without internet
+-   Why quantum computing will transform AI
+-   Building fair and unbiased AI systems
+-   Thinking about long-term impacts of technology
+-   Practical AI model development and deployment skills
 
-Solution: AI systems that analyze global climate data and optimize green interventions.
+## Final Thoughts
 
-AI Workflow: Processes satellite imagery, weather patterns, and energy usage.
-
-Benefits: Faster climate action and improved renewable energy planning.
-
-Risks: Avoiding unintended environmental impacts and high energy use.
-
-Bonus: Quantum Computing
-
-Used IBM Quantum Experience to build a simple quantum circuit.
-
-Explained how quantum systems can accelerate drug discovery.
-
-Covered basic quantum concepts relevant to future AI.
-
-Key Technologies Used
-
-TensorFlow & TensorFlow Lite
-
-Python
-
-Google Colab
-
-IBM Quantum Experience
-
-Kaggle datasets
-
-TCGA dataset
-
-What I Learned
-
-Running AI on small devices without internet
-
-Why quantum computing will transform AI
-
-Building fair and unbiased AI systems
-
-Thinking about long-term impacts of technology
-
-Practical AI model development and deployment skills
-
-Final Thoughts
-
-This assignment showed me that the future of AI is not just about advanced algorithms—it's about building responsible, fair, and human-centered technology. I’m excited for the future of AI and how it will transform the world.
+This assignment showed me that the future of AI is not just about
+advanced algorithms---it's about building responsible, fair, and
+human-centered technology. I'm excited for the future of AI and how it
+will transform the world.
